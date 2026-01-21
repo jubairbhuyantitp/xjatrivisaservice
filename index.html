@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Visa Information System</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background:#f4f6f8;
+  color:#333;
+}
+
+.container{
+  max-width:900px;
+  margin:auto;
+  background:#fff;
+  padding:25px;
+}
+
+/* Company Header */
+.company{
+  text-align:center;
+  border-bottom:2px solid #0b5ed7;
+  padding-bottom:12px;
+  margin-bottom:20px;
+}
+.company h1{
+  margin:0;
+  color:#0b5ed7;
+}
+.company p{
+  margin:4px 0;
+  font-size:14px;
+}
+
+/* Dashboard */
+.dashboard-title{
+  text-align:center;
+  font-size:22px;
+  color:#0b5ed7;
+  margin-bottom:20px;
+}
+
+.countries{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:15px;
+}
+
+.country-box{
+  border:1px solid #ddd;
+  padding:18px;
+  text-align:center;
+  font-weight:bold;
+}
+.country-box a{
+  text-decoration:none;
+  color:#0b5ed7;
+}
+
+/* Country Pages */
+.country-page{
+  display:none;
+}
+.country-page:target{
+  display:block;
+}
+
+/* Hide dashboard when any country page is active */
+.country-page:target ~ .dashboard{
+  display:none;
+}
+
+h2{
+  color:palevioletred;
+  text-align: center;
+}
+h3{
+    color: palevioletred;
+}
+h4{
+    color: red;
+}
+ul{
+  padding-left:20px;
+}
+li{
+  margin-bottom:8px;
+}
+
+.back-btn{
+  display:inline-block;
+  margin-top:20px;
+  text-decoration:none;
+  color:#0b5ed7;
+  font-weight:bold;
+}
+
+/* Print */
+@media print{
+  body{ background:#fff; }
+  .dashboard,
+  .back-btn{
+    display:none !important;
+  }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+  <!-- ================= COUNTRY PAGES (FIRST) ================= -->
+
+ <!-- Australia -->
+  <div id="Australia" class="country-page">
+    <div class="company">
+      <h1>Tripegate Ltd. (Xjatri)</h1>
+      <p>XIC Point Holding No. Kha- 213/2, 213/3 and 213, 5 Bir Uttam Rafiqul Islam Ave, Dhaka 1212</p>
+      <p>Mobile: 01844224393</p>
+    </div>
+
+    <h2><u>Australia Visa Requirements</u></h2>
+
+    <h3>Personal Documents</h3>
+    <ul>
+      <li>All original passports (new passport must have at least 06 months validity).</li>
+      <li>Recent photographs with white background (matte paper, 2 copies).</li>
+      <li>Birth Certificate and National ID Card.</li>
+      <li>Marriage Certificate and children’s birth certificates.</li>
+      <li>Last education details.</li>
+      <li>Present and previous employment details.</li>
+      <li>Family information.</li>
+    </ul>
+
+    <h3>Professional Documents</h3>
+    <ul>
+      <li>Trade License, Memorandum of Articles, VAT, IRC, etc. (for Business Persons).</li>
+      <li>No Objection Certificate (NOC) from the employer granting leave for the specified period (for Employees).</li>
+      <li>Pay Slip or Salary Certificate for the last 3 months (for Employees).</li>
+      <li>Visiting Card.</li>
+      <li>Business Letterhead (for Business Persons).</li>
+      <li>Present and previous employment details.</li>
+      <li>GO & Note Verbal for official passport holders.</li>
+    </ul>
+
+    <h3>Financial Documents</h3>
+    <ul>
+      <li>Bank Statement (personal or business) showing a consistent history for the last 6 months.</li>
+      <li>Bank Solvency Certificate.</li>
+      <li>Copies of documents showing other available funds, such as FDR, Saving Certificates, Share Statements, etc. (if available).</li>
+      <li>Asset Valuation Papers (if available).</li>
+      <li>Income Tax Certificate.</li>
+    </ul>
+
+    <h3>Overseas Documents (if any)</h3>
+    <ul>
+      <li>Personal Invitation Letter.</li>
+      <li>Business Invitation Letter (for business visits).</li>
+    </ul>
+
+    <h3>Others (if any)</h3>
+    <ul>
+      <li>Travel Health Insurance.</li>
+      <li>School Leave Letter and ID Card Copy (for students).</li>
+      <li>For Official Passport Holders, if a Note Verbal is available, Health Insurance is not mandatory.</li>
+    </ul>
+
+
+    <h4>NB. Pls. Note all of the expenditure for visa processing purpose is strictly nonrefundable. Visa information & different charges can be changed any time without prior notice. We provide only assistance and not any guarantee of getting visas. Please check the update visa information when you apply. This information sheet is prepared by us which are little bit more details than embassy requirements.</h4>
+
+    <a href="#" class="back-btn">← Back to Dashboard</a>
+  </div>
+
+
+  <!-- SINGAPORE -->
+  <div id="singapore" class="country-page">
+    <div class="company">
+      <h1>Your Travel Agency Name</h1>
+      <p>Address: Dhaka, Bangladesh</p>
+      <p>Mobile: 01XXXXXXXXX</p>
+    </div>
+
+    <h2>Singapore Visa Requirements</h2>
+
+    <ul>
+      <li>Valid passport copy</li>
+      <li>White background photograph</li>
+      <li>Hotel booking / Invitation letter</li>
+      <li>Bank statement</li>
+    </ul>
+
+    <a href="#" class="back-btn">← Back to Dashboard</a>
+  </div>
+
+  <!-- THAILAND -->
+  <div id="thailand" class="country-page">
+    <div class="company">
+      <h1>Your Travel Agency Name</h1>
+      <p>Address: Dhaka, Bangladesh</p>
+      <p>Mobile: 01XXXXXXXXX</p>
+    </div>
+
+    <h2>Thailand Visa Requirements</h2>
+
+    <ul>
+      <li>Passport</li>
+      <li>2 copies recent photo</li>
+      <li>Hotel booking</li>
+      <li>Return air ticket</li>
+    </ul>
+
+    <a href="#" class="back-btn">← Back to Dashboard</a>
+  </div>
+
+  <!-- ================= DASHBOARD (LAST) ================= -->
+  <div class="dashboard">
+
+    <div class="company">
+      <h1>Your Travel Agency Name</h1>
+      <p>Address: Dhaka, Bangladesh</p>
+      <p>Mobile: 01XXXXXXXXX</p>
+    </div>
+
+    <div class="dashboard-title">
+      All Countries Visa Information<br>
+      সকল দেশের ভিসা তথ্য
+    </div>
+
+    <div class="countries">
+      <div class="country-box"><a href="#Australia">Australia</a></div>
+      <div class="country-box"><a href="#singapore">Singapore</a></div>
+      <div class="country-box"><a href="#thailand">Thailand</a></div>
+    </div>
+
+  </div>
+
+</div>
+</body>
+</html>
